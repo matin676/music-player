@@ -1,4 +1,4 @@
-# Antigravity Music Player
+# Music Player
 
 A production-grade, accessible React + TypeScript music player built with a decoupled Web Audio engine, tactile Framer Motion micro-interactions, responsive mobile/desktop layouts, and performance-focused state management.
 

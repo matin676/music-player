@@ -92,7 +92,7 @@ export default function Player() {
           </div>
           <div>
             <span className="text-sm sm:text-base font-bold tracking-tight text-white block leading-none">
-              Antigravity Audio
+              Music Player
             </span>
             <span className="text-[11px] text-neutral-400 hidden sm:block mt-0.5">
               High-contrast media studio
