@@ -1,4 +1,6 @@
-let allMusic = [
+import { Track } from "../types";
+
+let allMusic: Omit<Track, "id">[] = [
   {
     name: "22",
     artist: "Alex Goot Λ Friends",
